@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "nXDnsdHF5Ik=",
+  "success": true,
+  "projectFilePath": "/home/modomkuy/MyFirstApp/MyFirstApp.csproj",
+  "expectedPackageFiles": [
+    "/home/modomkuy/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.0/microsoft.aspnetcore.app.ref.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
